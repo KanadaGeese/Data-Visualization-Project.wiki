@@ -1,4 +1,3 @@
-# Scoping Document for Data Visualization Project
 ## Team organization
 The method is that all the work that needs to be done has been set on a Github project Page linked to the repository. <br>
 We then work remotely seeing the progression rate of each project section. In case of help needed, they reach out in a Whatsapp group or can open help inquiry throught the issue section of the repository. <br>
