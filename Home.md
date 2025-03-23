@@ -1,4 +1,4 @@
-Welcome to the NBA Data Visualization Project Wiki!
+Welcome to the NBA Data Visualization Project Wiki !
 
 ## Information regarding the WIKI 
 The wikis you will find here are also available on the repository as markdown files.
