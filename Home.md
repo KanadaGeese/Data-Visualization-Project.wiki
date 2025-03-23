@@ -1,11 +1,13 @@
 Welcome to the NBA Data Visualization Project Wiki!
 
 ## Information regarding the Wiki
-The wikis you will find here are also available on the repository as markdown files.
-For now, there are two wikis : 
-- Home
-- Scoping Document
-- "Progress Log" is upcoming
+Welcome on the wiki of this Data Visualisation Project! 
+
+For now, there are three wikis : 
+
+- Progress_log (currently not finished)
+- The scoping document
+- The Website Updates
 
 ## Data Source : 
 [BasketBall Reference](https://www.basketball-reference.com)
