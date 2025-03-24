@@ -7,4 +7,5 @@
 - March 19th : Website index.html and style.css 
 - March 21st : Scoping Document and Readme File Update
 - March 22nd : D3.js learning - Youtube
-- March 23rd : v1.0 Website
+- March 23rd : v1.0.0-beta.1 [Website_PATCH.md](https://github.com/KanadaGeese/Data-Visualization-Project/wiki/Website_updates)
+- March 24th : v1.0.0-beta.2 : [Website_PATCH.md](https://github.com/KanadaGeese/Data-Visualization-Project/wiki/Website_updates)
