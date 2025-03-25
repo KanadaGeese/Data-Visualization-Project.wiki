@@ -7,6 +7,8 @@ This system allows people to work on several aspect of teh project not only spec
 ## Project Objective
 - Provide NBA fans, analysts valuable data to explore strenghts, weakenesses and trends over time in a visual and engaging way.
 
+- We came to this idea to make a data vosualization for NBA players as we have lacking sources which provide relevant insights on players.
+
 ## Target Audience
 - Primary Audience : NBA Fans
 - Sport Journalists
@@ -57,4 +59,10 @@ The web scrapping has been made in the following file : ``` Project.ipynb ```. S
 - Positive feedback from peers or intended users
 
 ## Related Work
-[Viziball](https://viziball.app/nba/en) : Radar Graph and Basketball Skill comparator Line graph evolution
+[Viziball](https://viziball.app/nba/en) : Radar Graph and Basketball Skill comparator Line graph evolution. They inspired us regarding what graphs are relevant to showcase and for the web-design.
+
+[MBTA Visualization](http://mbtaviz.github.io/) : The interactive map has inspired us to reproduce the same to showcase the player's changes throughout the years.
+
+[Discord](https://discord.com/) has been keen in the web design with their wonderful search toolbar in the computer Windows app.
+
+

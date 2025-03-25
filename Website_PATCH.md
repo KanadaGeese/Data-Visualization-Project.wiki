@@ -1,4 +1,4 @@
-## Version 1.0.0-beta.1
+## Version 1.0.0-beta.2
 ### What has been added
 - Creation of the Dashboard.
 - Selection of "similar characteristic players" (2)
