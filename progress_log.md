@@ -9,3 +9,8 @@
 - March 22nd : D3.js learning - Youtube
 - March 23rd : v1.0.0-beta.1 Read [Website_PATCH.md](https://github.com/KanadaGeese/Data-Visualization-Project/wiki/Website_PATCH)
 - March 24th : v1.0.0-beta.2 : Read [Website_PATCH.md](https://github.com/KanadaGeese/Data-Visualization-Project/wiki/Website_PATCH)
+- March 24th : Two test folders created for implementation in D2 of :
+    - Dashboard Design remake
+    - Dashboard adds more functionalities
+    - Introduces a more interactive map.
+    - Read [Website_PATCH.md](https://github.com/KanadaGeese/Data-Visualization-Project/wiki/Website_PATCH)

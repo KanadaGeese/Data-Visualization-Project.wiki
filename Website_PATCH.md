@@ -37,3 +37,20 @@
 - Miss a Line Graph and a Histogram
 - Miss a Player recap / Small text
 - Map : Interaction with information when points are hovered
+
+## Version 1.1.0-beta.1
+### What has been added
+- Dashboard Design has been remade
+- Features Wikipedia to provide Player pictures and Player Description
+- Logo has been added (Next update will give it hyperlink function)
+- Fixed player icon issues
+### To be fixed
+- Search Toolbar
+- Logo Clicking
+- Radio Charts
+- table Content Names
+### To be added
+- Interactive Map
+- Add a player to compare
+- Download Features
+- Line Graph and a Histogram
