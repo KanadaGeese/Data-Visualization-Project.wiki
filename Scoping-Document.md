@@ -2,7 +2,7 @@
 The method is that all the work that needs to be done has been set on a Github project Page linked to the repository. <br>
 We then work remotely seeing the progression rate of each project section. In case of help needed, they reach out in a Whatsapp group or can open help inquiry throught the issue section of the repository. <br>
 Each section is divided in many small tasks. Project Route provides us with more insight about the task such as : Level of priority, Size of task, Estimated time to accomplish and Progress state. <br>
-This system allows people to work on several aspect of teh project not only specialising into one. The objective is to have each team member able to carry a adata visaulization on it's own. 
+This system allows people to work on several aspect of teh project not only specialising into one. The objective is to have each team member able to carry a data visualisation on it's own. 
 
 ## Project Objective
 - Provide NBA fans, analysts valuable data to explore strenghts, weakenesses and trends over time in a visual and engaging way.
