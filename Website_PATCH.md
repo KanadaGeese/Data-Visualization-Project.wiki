@@ -1,4 +1,4 @@
-## Version 1.0.0-beta.2
+## Version 1.0.0-beta.1
 ### What has been added
 - Creation of the Dashboard.
 - Selection of "similar characteristic players" (2)
@@ -11,7 +11,7 @@
 - Map : Interaction with information when points are hovered
 - **Chart Interaction**
 - Naming
-### To be added [scheduled](https://github.com/KanadaGeese/Data-Visualization-Project)
+### To be added
 - **More charts and more relevant information on player**
 - Pictures of Players with whom is compared and choice of more players
 - Miss a Line Graph and a Histogram
@@ -19,7 +19,7 @@
 - Usage of Home page colors for brand matching
 - Better selection panel
 
-## Version 1.0.0-beta.1
+## Version 1.0.0-beta.2
 ### What has been added:
 - Creation of Glossary
 - Update of Sections in Homepage
@@ -38,7 +38,7 @@
 - Miss a Player recap / Small text
 - Map : Interaction with information when points are hovered
 
-## Version 1.1.0-beta.1
+## Version 1.0.0-beta.3
 ### What has been added
 - Dashboard Design has been remade
 - Features Wikipedia to provide Player pictures and Player Description
