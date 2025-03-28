@@ -5,9 +5,9 @@ Each section is divided in many small tasks. Project Route provides us with more
 This system allows people to work on several aspect of teh project not only specialising into one. The objective is to have each team member able to carry a data visualisation on it's own. 
 
 ## Project Objective
-- Provide NBA fans, analysts valuable data to explore strenghts, weakenesses and trends over time in a visual and engaging way.
+- Provide NBA fans, analysts valuable data to explore strengths, weaknesses and trends over time in a visual and engaging way.
 
-- We came to this idea to make a data vosualization for NBA players as we have lacking sources which provide relevant insights on players.
+- We came to this idea to make a data visualisation for NBA players as we have lacking sources which provide relevant insights on players.
 
 ## Target Audience
 - Primary Audience : NBA Fans
@@ -29,7 +29,7 @@ The web scrapping has been made in the following file : ``` Project.ipynb ```. S
 - Field Goal %
 - Assists, Rebounds, Steals & Blocks
 
-## Visualization types
+## Visualisation types
 - Bar Charts to compare players side by side
 - Histograms
 - Line Charts to highlight player progression
