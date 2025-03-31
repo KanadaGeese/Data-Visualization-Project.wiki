@@ -9,6 +9,7 @@ For now, there are three wikis :
 - The scoping document
 - The Website Updates
 
+[Link to the website](https://kanadageese.github.io/Data-Visualization-Project/)
 ## Data Source : 
 [BasketBall Reference](https://www.basketball-reference.com)
 

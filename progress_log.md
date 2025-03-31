@@ -14,3 +14,4 @@
     - Dashboard adds more functionalities
     - Introduces a more interactive map.
     - Read [Website_PATCH.md](https://github.com/KanadaGeese/Data-Visualization-Project/wiki/Website_PATCH)
+- March 31st : Website uploaded : [Website](https://kanadageese.github.io/Data-Visualization-Project/)

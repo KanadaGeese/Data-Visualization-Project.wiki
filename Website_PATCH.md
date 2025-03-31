@@ -54,3 +54,12 @@
 - Add a player to compare
 - Download Features
 - Line Graph and a Histogram
+
+## Version 1.0.0
+- Navigation bar renamed
+- Buttons added
+- Live Suggestion Bar added in [this page](https://kanadageese.github.io/Data-Visualization-Project/mapindex.html)
+- Interactive Map Implemented
+- Glossary Information updated
+- Fixed Wikipedia Liking & pictures
+- Fixed Radio Charts

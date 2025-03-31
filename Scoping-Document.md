@@ -71,4 +71,6 @@ As a whole, we believe this approach best fits the project and our team's cultur
 
 [Discord](https://discord.com/) has been key in the web design with their wonderful search toolbar in the computer Windows app.
 
+## Link to Data Visualization
 
+[Link](https://kanadageese.github.io/Data-Visualization-Project/)
