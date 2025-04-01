@@ -63,3 +63,7 @@
 - Glossary Information updated
 - Fixed Wikipedia Liking & pictures
 - Fixed Radio Charts
+
+## Version 1.0.1
+- Search Bar fixed
+- Radio charts Patched
